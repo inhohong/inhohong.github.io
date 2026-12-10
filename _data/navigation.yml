@@ -6,6 +6,9 @@ main:
   - title: "Presentation"
     url: /talks/    
 
+  - title: "Grant"
+    url: /grant/
+
   - title: "Teaching"
     url: /teaching/    
 
