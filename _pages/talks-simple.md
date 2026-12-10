@@ -14,6 +14,12 @@ Invited talks
 
 Oral talks
 ------
+1. S. Han, H. Jeong, E. Lee, C. Suh, H. Song, **I. Hong**, H. D. Kim, "Predicting Depressive Symptoms from Occupational Stressors with Machine Learning and Its SHAP-Based Interpretation", *2026 Fall Conference of the Korean Society for Preventive Medicine*, Oct 23, 2026.
+1. S. Kang, **I. Hong**, "Comparing Travel-Time and Distance Constraints in Urban Mobility with Gravity Models", *2026 Korean Physical Society Fall Meeting*, Oct 22, 2026.
+1. S. Kang, **I. Hong**, "Urban conditions reshape distance deterrence within a metropolitan mobility network", *12th International Conference on Computational Social Science (IC2S2)*, Jul 30, 2026.
+1. S. Kang, **I. Hong**, "Urban conditions reshape distance deterrence within a metropolitan mobility network", *Asia-Pacific Summer School and Conference on Networks and Complex Systems (APCNCS 2026)*, Jun 11, 2026.
+1. S. Nasr, **I. Hong**, H. D. Kim, "Mapping the Environmental Exposure System Using Mixed Graphical Models", *Asia-Pacific Summer School and Conference on Networks and Complex Systems (APCNCS 2026)*, Jun 10, 2026.
+1. S. Kang, **I. Hong**, "설명가능 머신러닝을 활용한 수도권 내 이동의 시공간적 결정요인 분석: 교통접근성과 폭염을 중심으로", *2025 Korea Academy of Complexity Studies Conference*, Dec 6, 2025.
 1. H. Jeong, S. Yang, S.-G. Park, **I. Hong**, H. D. Kim, "Predicting the Risk of Burnout Syndrome from Job Stress Factors with Machine Learning", *2025 Korean Institute of Smart Media Spring Meeting*, May 2, 2025.
 1. H. Lee, **I. Hong**, "Quantifying the influence of vocational education with text embedding and similarity-based networks", *2023 Korea Academy of Complexity Studies Conference*, Dec 16, 2023.
 1. D. Lee, O.-H. Kwon, **I. Hong**, J. Park, W.-S. Jung, H. Youn, "Mobility Connectedness: Uncovering socioeconomic bias and connectivity in urban mobility", *9th International Conference on Computational Social Science (IC2S2)*, Jul 18, 2023.
@@ -47,6 +53,11 @@ Oral talks
 
 Posters
 ------
+1. K. Park, **I. Hong**, "Convergence and Divergence of Scientific Fields in a National Research Funding System: A Text Embedding Network Approach", *2026 Korean Physical Society Fall Meeting*, Oct 20-24, 2026.
+1. S. Nasr, **I. Hong**, H. D. Kim, "Mapping the Environmental Exposure System Using Mixed Graphical Models", *2026 K-DS Conference*, Sep 11, 2026.
+1. S. Nasr, **I. Hong**, H. D. Kim, "Mapping the Environmental Exposure System Using Mixed Graphical Models", *2026 Korean Physical Society Spring Meeting*, Apr 21-24, 2026.
+1. S. Han, **I. Hong**, "Heritage Experience Landscape: Network Analysis of Cultural Heritage Visitor Experiences", *2025 Korean Physical Society Fall Meeting*, Oct 23-24, 2025.
+1. S. Kang, **I. Hong**, "Heterogeneity in urban mobility under extreme heat: evidence from the Seoul Metropolitan Area", *2025 Korean Physical Society Fall Meeting*, Oct 23-24, 2025.
 1. S. Kang, **I. Hong**, "Understanding the impact of extreme weather events on human mobility in the Seoul Metropolitan Area", *2025 Korean Physical Society Spring Meeting*, Apr 23-25, 2025.
 1. H. Jeong, **I. Hong**, "Structural analysis of international aid flow patterns for Sustainable Development Goals", *2025 Korean Physical Society Spring Meeting*, Apr 23-25, 2025.
 1. H. Jeong, **I. Hong**, "Understanding the Structure of International Cooperation with Aid Flows for Sustainable Development Goals", *Roles of Heterogeneity in Economical, Social, and Ecological Systems (RHINOS) 2024*, Nov 8-11, 2024.
